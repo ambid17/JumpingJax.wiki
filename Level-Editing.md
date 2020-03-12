@@ -1,10 +1,12 @@
 # Non-portal levels
 - Create a new scene
+- Go to File>Build Settings, and drag in the new scene, not the build index on the right side
 - Remove the MainCamera from the scene
 - Go to Assets/Prefab/PerLevelNecessities
     - Add the Checkpoint, EventSystem, and PortalBhopPlayer prefabs to the scene
 - In Assets/ScriptableObjects, right click > Create > ScriptableObjects > level
     - Update the level info scriptableObject created in that folder, leave the `IsPortalLevel` unchecked, fill out the rest of the `Set in Editor` properties, if necessary
+    - the `Level Build Index` is the `BuildIndex` from the Build Settings
 - Design the level
 - Go back to the ScriptableObject, and set the `Number of Checkpoints`
 - Open Assets/ScriptableObjects/LevelData > increase the size of `Levels` by one, and drag in the new level you created into the last slot
