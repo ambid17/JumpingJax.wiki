@@ -9,6 +9,7 @@
     - the `Level Build Index` is the `BuildIndex` from the Build Settings
 - Design the level
 - Go back to the ScriptableObject, and set the `Number of Checkpoints`
+    - on each `CheckPoint`, be sure to set its `Level`, this is the checkpoint order, starting from 1
 - Open Assets/ScriptableObjects/LevelData > increase the size of `Levels` by one, and drag in the new level you created into the last slot
 
 # Portal levels
