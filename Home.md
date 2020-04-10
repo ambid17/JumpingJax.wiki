@@ -1,6 +1,6 @@
 Welcome to the BunnyHopMaster wiki!
 
-Version planning:
+# Version planning:
 ## 0.5
 portal overlap
 redo UI (main menu)
