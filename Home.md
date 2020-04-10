@@ -16,3 +16,6 @@ Welcome to the BunnyHopMaster wiki!
 
 ## 0.8 
 - steam integration: workshop maps, achievements, etc
+
+## 1.0
+- release after extensive testing
