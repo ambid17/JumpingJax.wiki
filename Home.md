@@ -11,7 +11,7 @@ Welcome to the BunnyHopMaster wiki!
 - tutorial refactor: make objectives more clear, add ui for objectives
 
 ## 0.7
-- figure out style
+- figure out style of the game, add in prefabbed assets, textures, etc
 - level editor
 
 ## 0.8 
