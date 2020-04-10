@@ -4,18 +4,34 @@ Welcome to the BunnyHopMaster wiki!
 ## 0.5
 - portal overlap
 - redo UI (main menu)
+  - all of the UI should portray the "cartoon-y" feel the game has so far
+  - in game UI should reflect this
 - developer console
+  - should have loads of functionality to allow for easier runtime debugging and constant changing
 - tests
+  - should have as much of the UI functionality tested as possible
 
 ## 0.6
-- tutorial refactor: make objectives more clear, add ui for objectives
+This milestone focuses on a tutorial refactor
+- make objectives more clear, possibly highlight the next checkpoint
+- add UI for objectives
+- add a more in depth series of tutorial levels
+- a tutorial for shooting portals through each other
+- add a better guide to bunny hopping
+- add a tutorial for surfing
 
 ## 0.7
-- figure out style of the game, add in prefabbed assets, textures, etc
-- level editor
+this milestone focuses on making a Level Editor:
+- add in prefabbed assets, textures, etc
+- we want players to be able to make their own levels
+- we want players to be able to place, move, scale, and rotate object
+- it needs to be very clear how each object works: for example the green tiles that reset the player should be explained
 
 ## 0.8 
-- steam integration: workshop maps, achievements, etc
+this milestone focuses on steam integration:
+- should have achievements
+- should have a way to upload player-made maps to the workshop
+- should be able to download player made maps and play them
 
 ## 1.0
 - release after extensive testing
