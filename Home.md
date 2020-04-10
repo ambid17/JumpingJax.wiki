@@ -8,11 +8,11 @@ Welcome to the BunnyHopMaster wiki!
 - tests
 
 ## 0.6
-tutorial refactor: make objectives more clear, add ui for objectives
+- tutorial refactor: make objectives more clear, add ui for objectives
 
 ## 0.7
 - figure out style
 - level editor
 
 ## 0.8 
-steam integration: workshop maps, achievements, etc
+- steam integration: workshop maps, achievements, etc
