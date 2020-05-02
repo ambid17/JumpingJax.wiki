@@ -17,3 +17,7 @@ The idea for the game is to make a 3D platformer with the following mechanics bl
 
 ## Level selection inspiration
 - The layout of this level selection menu has the levels on the left, and a preview of them on the right. This is perfect since a feature to come in the future is a custom level editor. https://graphicriver.net/item/level-selection-screen-of-computer-game/18914905
+
+## Cyberpunk Inspiration
+- Level design: https://dribbble.com/shots/6810648-Casino-Hero-Animation
+- UI: https://dribbble.com/vino_costa
