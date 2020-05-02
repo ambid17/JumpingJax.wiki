@@ -1,5 +1,10 @@
 Welcome to the BunnyHopMaster wiki!
 
+# Game story
+Your futuristic cyborg doggo (let the user pick the breed) has a malfunction in his code that every time he sneezes he teleports. Every level is an adventure to go find your pupper. The story is set in the future (cyberpunk themed), and the puppy’s owner makes elaborate tools (bunny hopping boots, teleporter, etc) to go find him/her! 
+
+It even lets the tutorial fit into the narrative as it’s basically the dog’s owner trying to figure out how his new tools work!
+
 # Version planning:
 ## 0.5
 - portal overlap
