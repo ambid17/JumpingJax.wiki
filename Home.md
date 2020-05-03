@@ -7,6 +7,7 @@ It even lets the tutorial fit into the narrative as it’s basically the dog’s
 
 # Version planning:
 ## 0.5
+This milestone is to plan for the future: bug fixed, a dev console, etc.
 - portal overlap
 - redo UI (main menu)
   - all of the UI should portray the "cartoon-y" feel the game has so far
@@ -17,6 +18,13 @@ It even lets the tutorial fit into the narrative as it’s basically the dog’s
   - should have as much of the UI functionality tested as possible
 
 ## 0.6
+This milestone focuses on making a Level Editor:
+- add in prefabbed assets, textures, etc
+- we want players to be able to make their own levels
+- we want players to be able to place, move, scale, and rotate object
+- it needs to be very clear how each object works: for example the green tiles that reset the player should be explained
+
+## 0.7
 This milestone focuses on a tutorial refactor
 - make objectives more clear, possibly highlight the next checkpoint
 - add UI for objectives
@@ -25,15 +33,9 @@ This milestone focuses on a tutorial refactor
 - add a better guide to bunny hopping
 - add a tutorial for surfing
 
-## 0.7
-this milestone focuses on making a Level Editor:
-- add in prefabbed assets, textures, etc
-- we want players to be able to make their own levels
-- we want players to be able to place, move, scale, and rotate object
-- it needs to be very clear how each object works: for example the green tiles that reset the player should be explained
 
 ## 0.8 
-this milestone focuses on steam integration:
+This milestone focuses on steam integration:
 - should have achievements
 - should have a way to upload player-made maps to the workshop
 - should be able to download player made maps and play them
