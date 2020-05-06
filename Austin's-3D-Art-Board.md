@@ -35,10 +35,16 @@ Fleets of flying cars forming layers of traffic jams
 
 ## Art Style
 
-Maintains a certain level of grunge/clutter without textures 
+Maintains a certain level of grunge/clutter without textures - JUST geometry and solid colors.
 
 <img src="https://cdnb.artstation.com/p/assets/images/images/020/610/705/large/joao-mendes-j-b-ribeiro-cyberpunk-lowpoly-4k-3.jpg?1568469645" height="500">
 
 Uses textures to create details while maintaining low-poly untextured style
 
 <img src="https://cdn1.epicgames.com/ue/product/Screenshot/Screenshots05%20copy-1920x1080-25aa8135867a8838ff4dfa3d9d01ad6c.jpg" height="500">
+
+<img src="https://i.pinimg.com/originals/bc/45/bb/bc45bbb7e87592657d3445a8aceb2bb1.png" height="500">
+
+Tokyo42 uses simple geometry with high-detail focal points without the difference being jarring
+
+<img src="https://steamcdn-a.akamaihd.net/steam/apps/490450/ss_1df64f11395ece5d2469462a00a145c9d6c8241e.1920x1080.jpg?t=1573493424" height="500">
