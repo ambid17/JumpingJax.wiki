@@ -4,6 +4,7 @@
 ## Environment
 
 Foggy, neon glow - helpful for creating atmosphere AND hiding the lack of buildings beyond a few hundred meters!
+I like the additive nature of the fog here- it doesn't make things more dull, it makes them brighter!
 
 <img src="https://i.imgur.com/63x3Snk.jpg" height="500">
 
