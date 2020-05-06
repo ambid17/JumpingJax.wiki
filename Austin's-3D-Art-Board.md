@@ -1,4 +1,3 @@
-
 # Style references
 
 ## Environment
@@ -27,3 +26,11 @@ Huge lettered signs everywhere, massive monolithic structures
 Fleets of flying cars forming layers of traffic jams 
 
 <img src="https://cdn.arstechnica.net/wp-content/uploads/archive/03-21-2011/10_FifthElement.jpg" height="500">
+
+
+
+##Art Style
+
+Maintains a certain level of grunge/clutter without textures 
+
+<img src="https://cdnb.artstation.com/p/assets/images/images/020/610/705/large/joao-mendes-j-b-ribeiro-cyberpunk-lowpoly-4k-3.jpg?1568469645" height="500">
