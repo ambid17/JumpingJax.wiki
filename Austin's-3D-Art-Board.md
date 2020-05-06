@@ -38,3 +38,7 @@ Fleets of flying cars forming layers of traffic jams
 Maintains a certain level of grunge/clutter without textures 
 
 <img src="https://cdnb.artstation.com/p/assets/images/images/020/610/705/large/joao-mendes-j-b-ribeiro-cyberpunk-lowpoly-4k-3.jpg?1568469645" height="500">
+
+Uses textures to create details while maintaining low-poly untextured style
+
+<img src="https://cdn1.epicgames.com/ue/product/Screenshot/Screenshots05%20copy-1920x1080-25aa8135867a8838ff4dfa3d9d01ad6c.jpg" height="500">
