@@ -45,7 +45,10 @@ Uses textures to create details while maintaining low-poly untextured style
 
 <img src="https://i.pinimg.com/originals/bc/45/bb/bc45bbb7e87592657d3445a8aceb2bb1.png" height="500">
 
+
 Tokyo42 uses simple geometry with high-detail focal points without the difference being jarring
+
+NOTE: In terms of color and atmosphere Tokyo42 doesn't match what I'm going for AT ALL. just some good references for   geometry and how they squeezed in detail.
 
 <img src="https://steamcdn-a.akamaihd.net/steam/apps/490450/ss_1df64f11395ece5d2469462a00a145c9d6c8241e.1920x1080.jpg?t=1573493424" height="500">
 
