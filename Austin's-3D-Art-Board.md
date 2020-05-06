@@ -2,5 +2,5 @@
 #Style references
 
 ##Environment
-![](https://imgur.com/63x3Snk)
+![](https://i.imgur.com/63x3Snk.jpg)
 
