@@ -1,4 +1,7 @@
-# Style references
+# References
+
+Jump to:
+[Environment](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#environment) | [Art style](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#art-style)
 
 ## Environment
 
@@ -29,7 +32,7 @@ Fleets of flying cars forming layers of traffic jams
 
 
 
-##Art Style
+## Art Style
 
 Maintains a certain level of grunge/clutter without textures 
 
