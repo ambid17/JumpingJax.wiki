@@ -10,23 +10,33 @@ Foggy, neon glow - helpful for creating atmosphere AND hiding the lack of buildi
 I like the additive nature of the fog here- it doesn't make things more dull like IRL, it makes them brighter!
 
 <img src="https://i.imgur.com/63x3Snk.jpg" height="500">
+
 ***
+
 Glowy atmosphere & airborne cars!
 
 <img src="https://cdna.artstation.com/p/assets/images/images/002/551/542/large/nikolai-lockertsen-image.jpg?1463005479" height="500">
+
 ***
+
 Immense verticality - city goes higher than you can even see 
 
 <img src="https://pm1.narvii.com/6058/b4ce57e3d8eca31340132ea4fbe74247453d43b6_hq.jpg" height="500">
+
  ***
+
 Misty purple/pink/blue glow
 
 <img src="https://i.redd.it/jias3sok0wj01.jpg" height="500">
+
 ***
+
 Huge lettered signs everywhere, massive monolithic structures
 
 <img src="https://66.media.tumblr.com/b4e0289f845a30b03bdfbcc75ac117bb/tumblr_mf0qkigBvs1rsagu3o1_1280.jpg" height="500">
+
 ***
+
 Fleets of flying cars forming layers of traffic jams 
 
 <img src="https://cdn.arstechnica.net/wp-content/uploads/archive/03-21-2011/10_FifthElement.jpg" height="500">
@@ -38,12 +48,15 @@ Fleets of flying cars forming layers of traffic jams
 Maintains a certain level of grunge/clutter without textures - JUST geometry and solid colors.
 
 <img src="https://cdnb.artstation.com/p/assets/images/images/020/610/705/large/joao-mendes-j-b-ribeiro-cyberpunk-lowpoly-4k-3.jpg?1568469645" height="500">
+
 ***
+
 Uses textures to create details while maintaining low-poly untextured style
 
 <img src="https://cdn1.epicgames.com/ue/product/Screenshot/Screenshots05%20copy-1920x1080-25aa8135867a8838ff4dfa3d9d01ad6c.jpg" height="500">
 
 <img src="https://i.pinimg.com/originals/bc/45/bb/bc45bbb7e87592657d3445a8aceb2bb1.png" height="500">
+
 ***
 
 Tokyo42 uses simple geometry with high-detail focal points without the difference being jarring
