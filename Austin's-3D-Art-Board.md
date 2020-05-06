@@ -51,6 +51,3 @@ Tokyo42 uses simple geometry with high-detail focal points without the differenc
 
 <img src="https://steamcdn-a.akamaihd.net/steam/apps/490450/ss_d087a3d4f61a61d370eacb9c21732e0f395a035f.1920x1080.jpg?t=1573493424" height="500">
 
-<img src="https://steamcdn-a.akamaihd.net/steam/apps/490450/ss_1df64f11395ece5d2469462a00a145c9d6c8241e.1920x1080.jpg?t=1573493424" height="500">
-
-<img src="https://steamcdn-a.akamaihd.net/steam/apps/490450/ss_1df64f11395ece5d2469462a00a145c9d6c8241e.1920x1080.jpg?t=1573493424" height="500">
