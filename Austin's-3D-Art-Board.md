@@ -2,7 +2,7 @@
 
 _Jump to:_
 
-[Environment](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#environment)  |  [Art style](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#art-style)
+[Environment](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#environment)  |  [Art style](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#art-style)  |  [Notes](https://github.com/ambid17/BunnyHopMaster/wiki/Austin's-3D-Art-Board#notes)
 
 ## Environment
 
@@ -68,3 +68,7 @@ NOTE: In terms of color and atmosphere Tokyo42 doesn't match what I'm going for 
 <img src="https://steamcdn-a.akamaihd.net/steam/apps/490450/ss_d087a3d4f61a61d370eacb9c21732e0f395a035f.1920x1080.jpg?t=1573493424" height="500">
 
 ***
+
+#Notes
+
+Bunnyhop9 - make inner building under construction. Rebar, steel beams, etc. orange = outside wall
