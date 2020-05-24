@@ -1,0 +1,20 @@
+- Glider
+- Wall walking boots
+- Interactable objects?
+  - objects that hold a button pressed down which acts as a trigger (opening a door for example)
+  -  
+- air vents that shoot you up in the air
+- power ups
+  - speed boost
+  - grappling hook
+  - super jump
+  - double jump
+  - wall running 
+- platform generator gun (create your own platforms)
+- platform manipulator (it allows you to move platforms a certain amount until it runs out of energy)
+- drone that you pilot and acts as a platform
+- iron man suit to fly around
+- easter eggs:
+  - the corgi has hidden bones all over the map, find them to get achievements
+- challenge mode: once you beat the game you can open a map and teleport to any of the districts
+- story mode: as you complete it, the map unlocks more places to teleport to it, and there's fog on places you haven't visited
