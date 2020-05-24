@@ -24,8 +24,9 @@ Meeting table of contents:
 - Maciej: needs help with steam issues
 - Sabien: continue level design. 
 story layout: start in the basement lab, and follows dog out into an urban setting where the dog is on top of the building across the street.
+send pics of the first district layout
 
-- Austin:
+- Austin: first person hand models first pass. player prefs delete tool.
 - Molly:
 
 - Daniel:
