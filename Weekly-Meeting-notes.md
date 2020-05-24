@@ -16,3 +16,17 @@ Meeting table of contents:
 - plan out any other components we can pull out into their own plugins. I'm thinking we can pull out the Portals, and movement mechanics into their own plugins so we can use them in other projects
 - if the game is gonna be open world, we need to discuss how a level editor would work
 - talk about getting more specialized roles onto the project finding maybe: sound designer, level designer, etc
+
+## Meeting notes 5/24/2020:
+- Shervin: Worked on the character illustration, going to add goggles to player. Will look into the dogs next and making a high fidelity model of the character. Maybe look into changing the player's limbs to be customized (for example springs in the knees for bunnyhopping, skates for surfing, iron man gloves for the hands)
+- Marla: More buildings, iterate on portal C.
+
+- Maciej: needs help with steam issues
+- Sabien: continue level design. 
+story layout: start in the basement lab, and follows dog out into an urban setting where the dog is on top of the building across the street.
+
+- Austin:
+- Molly:
+
+- Daniel:
+- Priscilla
