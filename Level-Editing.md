@@ -1,6 +1,6 @@
 # Non-portal levels
 - Create a new scene
-- Go to File>Build Settings, and drag in the new scene, not the build index on the right side
+- Go to File>Build Settings, and drag in the new scene, note the build index on the right side
 - Remove the MainCamera from the scene
 - Go to Assets/Prefab/PerLevelNecessities
     - Add the Checkpoint, EventSystem, and PortalBhopPlayer prefabs to the scene
