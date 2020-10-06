@@ -38,6 +38,7 @@ KarMac:
 - bhop_arcane_v1, bhop_bfur, bhop_freedompuppies, any of the stref or altic maps,  bhop_sqee, bhop_eazy_v2
 - https://gamebanana.com/maps/201164
 - bhop_blackglow_csgo
+- bhop_anini
 
 ## Notes
 - keep the maps visually simple at the beginning since you will need to flick your camera a bunch to gain speed
