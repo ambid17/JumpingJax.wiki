@@ -2,7 +2,7 @@
 - Update the game's version
 - in the steam works sdk create the following folder: `\steamworks_sdk_149\sdk\tools\ContentBuilder\content\<windows/max/linux>_content`
 - build the game in unity
-- copy the `jumpingjax.exe` and `jumpingjax_data` folder to the `<architecture>_content` folder
+- copy the contents of the folder to the `<architecture>_content` folder
 - update the app build script `steamworks_sdk_149\sdk\tools\ContentBuilder\scripts`
     - change the file name to `app_build_<app_id>.vdf`
     - in the file, update the:
