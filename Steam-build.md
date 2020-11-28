@@ -1,4 +1,5 @@
 ## In Unity make a build
+- delete level completion
 - Update the game's version
 - in the steam works sdk create the following folder: `\steamworks_sdk_149\sdk\tools\ContentBuilder\content\<windows/max/linux>_content`
 - build the game in unity
